@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.1
+
+- Installs, update checks and links point at the repository's new home, `orimovo/handover`. Nothing changes in how handover works.
+
 ## 0.17.0
 
 - Windows: handover can start with the PC, before you sign in, like a service. Run `handover service install` from an administrator terminal and enter your Windows password: the relay and auto-pickup then run as you (your Claude Code, Codex, git and gh sign-ins all work) from boot, without admin rights. From a normal terminal it runs at login, as before. `handover status` and `handover doctor` say which one you have, and `uninstall.ps1` removes either.
